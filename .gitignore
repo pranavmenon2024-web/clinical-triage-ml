@@ -1,0 +1,4 @@
+*.pkl
+*.csv
+ed2022
+__pycache__/
